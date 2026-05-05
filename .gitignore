@@ -1,0 +1,15 @@
+# Excel lock files (criados quando a planilha esta aberta)
+~$*
+
+# Snippets intermediarios entregues durante o desenvolvimento
+*_snippet.bas
+
+# Versoes antigas/intermediarias dos arquivos de classe
+clsCampoLayout1.bas
+clsLayout1.bas
+
+# Arquivos gerados pelos testes de exportacao
+exportado_*.txt
+
+# Pasta auxiliar do agente
+.claude/
